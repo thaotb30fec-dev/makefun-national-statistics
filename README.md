@@ -1,5 +1,10 @@
 # NationStats — Country Statistics Explorer
 
+[![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/thaotb30fec-dev/makefun-national-statistics/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/thaotb30fec-dev/makefun-national-statistics/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+
+
 An entry for the make.fun bounty **“Make the best national statistics site”**
 (`best-national-statistics-site-20261126-0539`).
 
